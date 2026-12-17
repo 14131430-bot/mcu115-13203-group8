@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="brand_array">
+        <item>全部廠牌 (All Brands)</item>
+        <item>Samsung (三星)</item>
+        <item>Apple (蘋果)</item>
+        <item>Xiaomi (小米)</item>
+    </string-array>
+
+    <string-array name="sort_array">
+        <item>預設排序 (Default)</item>
+        <item>價格：低至高 (Price Low to High)</item>
+        <item>價格：高至低 (Price High to Low)</item>
+        <item>評分：高至低 (Rating High to Low)</item>
+    </string-array>
+</resources>
