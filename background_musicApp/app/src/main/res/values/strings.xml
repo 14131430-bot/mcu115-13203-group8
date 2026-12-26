@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">background_musicApp</string>
+    <string name="tab_start">Start</string>
+    <string name="tab_progress">Progress</string>
+    <string name="tab_result">Result</string>
+    <string name="btn_start">Start</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="idle">Idle</string>
+    <string name="preparing">Preparing...</string>
+    <string name="working">Working...</string>
+    <string name="work_ended">背景工作結束</string>
+    <string name="canceled">Canceled</string>
+</resources>
